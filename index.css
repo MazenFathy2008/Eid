@@ -1,0 +1,43 @@
+*{
+  box-sizing: border-box;
+  font-family: "Roboto";
+}
+body,html{
+  background-color: black;
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  background: #ff6044 ;
+  background-position: bottom;
+}
+header{
+  text-align: center;
+  text-transform: capitalize;
+}
+.greeting{
+  font-size: 14px;
+  color: aqua;
+  font-style: italic;
+}
+ul{
+  text-decoration: underline;
+}
+main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+#IMG{
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+}
+a{
+  font-weight: bold;
+}
+.con{
+  display: flex;
+  flex-direction: column;
+}
